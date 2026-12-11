@@ -1,307 +1,336 @@
 
-# Machine Learning & Deep Learning
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=230&section=header&text=Machine%20Learning%20Projects&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Learning%20by%20building&descAlignY=58&descSize=18" width="100%" alt="Machine Learning Projects Banner"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0B132B,50:1C2541,100:3A506B&text=MACHINE%20LEARNING&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=Exploration%20%7C%20Experimentation%20%7C%20Implementation&descSize=17&descAlignY=62&animation=fadeIn" width="100%"/>
 
-<p align="center">
-  <a href="https://github.com/dk0204-tech/Beginner_ML">
-    <img src="https://img.shields.io/github/stars/dk0204-tech/Beginner_ML?style=for-the-badge&logo=github&color=blue" alt="Stars"/>
-  </a>
-  <a href="https://github.com/dk0204-tech/Beginner_ML/fork">
-    <img src="https://img.shields.io/github/forks/dk0204-tech/Beginner_ML?style=for-the-badge&logo=github&color=blue" alt="Forks"/>
-  </a>
-  <img src="https://img.shields.io/github/last-commit/dk0204-tech/Beginner_ML?style=for-the-badge&color=success" alt="Last Commit"/>
-  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Focus-Machine%20Learning-orange?style=for-the-badge" alt="Focus"/>
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+Machine+Learning;Building+Neural+Networks;Experimenting+with+Deep+Learning;Turning+Ideas+into+Implementations" alt="Typing SVG"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=5BC0BE&center=true&vCenter=true&width=750&lines=Exploring+Machine+Learning;Understanding+Deep+Learning;Building+Intelligent+Systems;Learning+Through+Implementation" />
 
----
+<br/><br/>
 
-## About
+<img src="https://img.shields.io/github/stars/dk0204-tech/Beginner_ML?style=for-the-badge&logo=github&color=1C2541&labelColor=0B132B"/>
+<img src="https://img.shields.io/github/forks/dk0204-tech/Beginner_ML?style=for-the-badge&logo=github&color=1C2541&labelColor=0B132B"/>
+<img src="https://img.shields.io/github/last-commit/dk0204-tech/Beginner_ML?style=for-the-badge&color=1C2541&labelColor=0B132B"/>
+<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 
-Welcome to my Machine Learning repository.
+<br/><br/>
 
-This is a growing collection of projects, experiments, and implementations built while exploring the world of Artificial Intelligence.
+**A collection of machine learning and deep learning projects, implementations, and experiments.**
 
-From classical machine learning algorithms to neural networks, computer vision, natural language processing, and deep learning, each project represents an opportunity to understand a concept by actually building with it.
-
-The focus is on practical implementation — working with datasets, experimenting with algorithms, training models, analysing results, and understanding how intelligent systems learn from data.
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dk0204-tech&repo=Beginner_ML&theme=tokyonight&hide_border=true" alt="Beginner ML Repository Card"/>
-</p>
-
-## Technology Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,anaconda,tensorflow,pytorch,git,github,vscode&perline=7" alt="Technology Stack"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NLTK-3776AB?style=flat"/>
-</p>
-
-| Category                    | Technologies                   |
-| --------------------------- | ------------------------------ |
-| Programming                 | Python                         |
-| Data Processing             | NumPy, Pandas                  |
-| Data Visualization          | Matplotlib, Seaborn            |
-| Machine Learning            | Scikit-learn                   |
-| Deep Learning               | TensorFlow, Keras, PyTorch     |
-| Natural Language Processing | NLTK, TF-IDF                   |
-| Development                 | Jupyter Notebook, VS Code, Git |
+</div>
 
 ---
 
-# Project Showcase
+# Overview
 
-A look at the different projects explored throughout this repository.
+This repository documents my exploration of Machine Learning and Artificial Intelligence through practical implementations.
 
-## 01. Machine Learning
+It brings together projects covering fundamental algorithms, data analysis, predictive modelling, natural language processing, neural networks, computer vision, and deep learning.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Supervised%20Learning-Classification%20%7C%20Regression-blue?style=for-the-badge" alt="Supervised Learning"/>
-</p>
+The objective is to understand the underlying concepts, experiment with different techniques, and develop practical experience by building models and working with datasets.
 
-| Project                                                    | Description                                                      |
-| ---------------------------------------------------------- | ---------------------------------------------------------------- |
-| [Iris Flower Classification](./01_Iris_Classification/)    | Classification of Iris flower species using Decision Trees.      |
-| [Titanic Survival Prediction](./02_Titanic_Survival/)      | Predicting passenger survival using historical passenger data.   |
-| [House Price Prediction](./03_House_Price_Prediction/)     | Predicting property prices using regression techniques.          |
-| [Wine Quality Prediction](./04_Wine_Quality/)              | Analysing chemical properties to predict wine quality.           |
-| [Waiter's Tip Prediction](./08_Waiters_Tip_Prediction/)    | Predicting restaurant tips through regression and data analysis. |
-| [Customer Segmentation](./10_Customer_Segmentation/)       | Discovering customer groups using K-Means clustering.            |
-| [Loan Approval Prediction](./11_Loan_Approval_Prediction/) | Predicting loan approval using applicant information.            |
-| [Heart Disease Prediction](./12_Heart_Disease_Prediction/) | Exploring healthcare data using classification algorithms.       |
+Rather than focusing only on theoretical explanations, this repository emphasizes implementation, experimentation, and continuous improvement.
 
-## 02. Natural Language Processing
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/NLP-Text%20Processing%20%26%20Analysis-purple?style=for-the-badge" alt="NLP"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:5BC0BE,100:3A506B" width="85%"/>
 
-| Project                                                          | Description                                               |
-| ---------------------------------------------------------------- | --------------------------------------------------------- |
-| [Spam Detection](./05_Spam_Detection/)                           | Identifying spam messages through text classification.    |
-| [Fake News Detection](./06_Fake_News_Detection/)                 | Analysing news content using NLP and machine learning.    |
-| [Twitter Sentiment Analysis](./07_Twitter_Sentiment/)            | Understanding sentiment and opinions expressed in tweets. |
-| [Movie Recommendation System](./19_Movie_Recommendation_System/) | Exploring content-based movie recommendations.            |
+<table>
+<tr>
+<td align="center" width="25%">
+<h3>Machine Learning</h3>
+Classification, Regression and Clustering
+</td>
+<td align="center" width="25%">
+<h3>Deep Learning</h3>
+Neural Networks and Model Architectures
+</td>
+<td align="center" width="25%">
+<h3>Computer Vision</h3>
+Image Processing and Recognition
+</td>
+<td align="center" width="25%">
+<h3>NLP</h3>
+Text Processing and Analysis
+</td>
+</tr>
+</table>
 
-## 03. Deep Learning & Computer Vision
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Deep%20Learning-Neural%20Networks%20%26%20Vision-red?style=for-the-badge" alt="Deep Learning"/>
-</p>
+# Technology Stack
 
-| Project                                                                  | Description                                                |
-| ------------------------------------------------------------------------ | ---------------------------------------------------------- |
-| [Handwritten Digit Recognition](./15_Recognizing_Handwritten_Digits/)    | Recognizing handwritten numbers using K-Nearest Neighbors. |
-| [Handwritten Digit Neural Network](./16_Identifying_Handwritten_Digits/) | Digit recognition using neural networks and TensorFlow.    |
-| [Handwritten Digit CNN](./17_Classifying_Handwritten_Digits/)            | Handwritten digit classification using CNNs.               |
-| [Sequential Neural Network](./18_Sequential_Model/)                      | Building and training neural networks using Keras.         |
-| [Image Classification](./20_Image_Classification_CNN/)                   | Multi-class image classification using CNNs and CIFAR-10.  |
+<div align="center">
 
-## 04. Advanced Applications
+### Programming and Development
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Applied%20AI-Time%20Series%20%7C%20OCR%20%7C%20Prediction-0A9396?style=for-the-badge" alt="Applied AI"/>
-</p>
+<img src="https://skillicons.dev/icons?i=python,jupyter,vscode,git,github&theme=dark" />
 
-| Project                                                         | Description                                                     |
-| --------------------------------------------------------------- | --------------------------------------------------------------- |
-| [Stock Price Prediction](./21_Stock_Price_Prediction_LSTM/)     | Time-series forecasting using LSTM networks.                    |
-| [Deep Learning OCR](./23_Deep_Learning_OCR_Handwritten_Digits/) | Exploring handwritten digit recognition with deep learning.     |
-| [Deep OCR System](./24_Deep_OCR_System/)                        | Exploring OCR implementation using PyTorch and computer vision. |
+<br/><br/>
+
+### Machine Learning and Deep Learning
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+
+</div>
+
+| Domain | Technologies |
+|:---|:---|
+| Programming | Python |
+| Data Manipulation | NumPy, Pandas |
+| Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| Deep Learning | TensorFlow, Keras, PyTorch |
+| Natural Language Processing | NLTK, TF-IDF |
+| Development Environment | Jupyter Notebook, VS Code |
 
 ---
 
-# How Machine Learning Projects Work
+# Project Portfolio
 
-Most machine learning projects follow an iterative process that takes raw data and turns it into a model capable of making predictions.
+The repository contains implementations across multiple areas of Machine Learning and Deep Learning.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/01-Data%20Collection-264653?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/02-Data%20Analysis-287271?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/03-Preprocessing-2A9D8F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/04-Model%20Training-E9C46A?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/05-Evaluation-E76F51?style=for-the-badge"/>
-</p>
+## Machine Learning
 
-## Machine Learning Workflow
+| Project | Description |
+|:---|:---|
+| [Iris Classification](./01_Iris_Classification/) | Classification of Iris flower species |
+| [Titanic Survival Prediction](./02_Titanic_Survival/) | Passenger survival prediction |
+| [House Price Prediction](./03_House_Price_Prediction/) | Property price estimation |
+| [Wine Quality Prediction](./04_Wine_Quality/) | Wine quality classification |
+| [Waiter's Tip Prediction](./08_Waiters_Tip_Prediction/) | Regression-based tip prediction |
+| [Customer Segmentation](./10_Customer_Segmentation/) | Customer grouping using clustering |
+| [Loan Approval Prediction](./11_Loan_Approval_Prediction/) | Loan approval classification |
+| [Heart Disease Prediction](./12_Heart_Disease_Prediction/) | Healthcare data classification |
+| [Medical Insurance Prediction](./13_Medical_Insurance_Prediction/) | Medical insurance cost prediction |
+| [Customer Churn Prediction](./14_Customer_Churn_Prediction/) | Customer churn analysis |
+
+## Natural Language Processing
+
+| Project | Description |
+|:---|:---|
+| [Spam Detection](./05_Spam_Detection/) | Spam message classification |
+| [Fake News Detection](./06_Fake_News_Detection/) | Fake news classification |
+| [Twitter Sentiment Analysis](./07_Twitter_Sentiment/) | Sentiment analysis of tweets |
+| [Movie Recommendation System](./19_Movie_Recommendation_System/) | Content-based recommendations |
+
+## Deep Learning and Computer Vision
+
+| Project | Description |
+|:---|:---|
+| [Handwritten Digit Recognition](./15_Recognizing_Handwritten_Digits/) | Digit recognition using machine learning |
+| [Neural Network Digit Recognition](./16_Identifying_Handwritten_Digits/) | Neural network-based digit classification |
+| [CNN Digit Classification](./17_Classifying_Handwritten_Digits/) | Convolutional neural networks |
+| [Sequential Neural Network](./18_Sequential_Model/) | Sequential deep learning models |
+| [Image Classification](./20_Image_Classification_CNN/) | CNN-based image classification |
+
+## Advanced Applications
+
+| Project | Description |
+|:---|:---|
+| [Stock Price Prediction](./21_Stock_Price_Prediction_LSTM/) | Time-series forecasting using LSTM |
+| [Deep Learning OCR](./23_Deep_Learning_OCR_Handwritten_Digits/) | Deep learning-based handwritten digit recognition |
+| [Deep OCR System](./24_Deep_OCR_System/) | OCR experimentation using deep learning |
+
+---
+
+# Machine Learning Workflow
+
+A typical machine learning project involves several interconnected stages, from understanding the problem to evaluating the final model.
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&text=DATA%20%20%E2%86%92%20%20PROCESSING%20%20%E2%86%92%20%20TRAINING%20%20%E2%86%92%20%20EVALUATION&fontSize=19&fontColor=FFFFFF&color=0:0B132B,100:3A506B" width="100%"/>
+
+</div>
+
+## Development Pipeline
 
 ```mermaid
 flowchart TD
-    A([Problem Definition]) --> B[Data Collection]
-    B --> C[Exploratory Data Analysis]
-    C --> D[Data Cleaning]
-    D --> E[Data Preprocessing]
-    E --> F[Feature Engineering]
-    F --> G[Train / Test Split]
-    G --> H[Model Selection]
-    H --> I[Model Training]
-    I --> J[Model Evaluation]
-    J --> K{Performance Satisfactory?}
-    K -->|No| L[Hyperparameter Tuning]
+    A["Problem Definition"] --> B["Data Collection"]
+    B --> C["Exploratory Data Analysis"]
+    C --> D["Data Cleaning"]
+    D --> E["Preprocessing"]
+    E --> F["Feature Engineering"]
+    F --> G["Train-Test Split"]
+    G --> H["Model Selection"]
+    H --> I["Model Training"]
+    I --> J["Model Evaluation"]
+    J --> K{"Performance Acceptable?"}
+    K -->|No| L["Hyperparameter Optimization"]
     L --> I
-    K -->|Yes| M[Prediction & Analysis]
-    M --> N([Results])
+    K -->|Yes| M["Prediction"]
+    M --> N["Results and Analysis"]
 ```
 
-### 1. Data Collection
+## Core Development Stages
 
-Gathering datasets relevant to the problem being solved.
+**01. Problem Definition**
 
-### 2. Exploratory Data Analysis
+Identify the problem, understand the expected outcome, and determine the appropriate machine learning approach.
 
-Understanding the data through statistics, distributions, correlations, and visualizations.
+**02. Data Collection**
 
-### 3. Data Preprocessing
+Acquire datasets relevant to the problem and understand their structure.
 
-Handling missing values, duplicates, categorical variables, and inconsistent data.
+**03. Exploratory Data Analysis**
 
-### 4. Feature Engineering
+Study distributions, correlations, relationships, and patterns within the data.
 
-Selecting and transforming relevant features to improve model learning.
+**04. Data Preprocessing**
 
-### 5. Model Development
+Handle missing values, duplicates, categorical variables, and inconsistent information.
 
-Choosing suitable algorithms and training models using the prepared dataset.
+**05. Feature Engineering**
 
-### 6. Model Evaluation
+Select, transform, and prepare relevant features for model development.
 
-Testing the trained model with appropriate evaluation metrics.
+**06. Model Development**
 
-### 7. Optimization
+Select suitable algorithms and train models using prepared datasets.
 
-Experimenting with parameters, features, and different modelling approaches.
+**07. Model Evaluation**
 
-### 8. Prediction
+Evaluate performance using metrics appropriate to the problem.
 
-Using the trained model to generate predictions and analyse results.
+**08. Optimization**
 
-*The exact steps vary depending on the project and the learning algorithm.*
+Experiment with parameters, model configurations, and alternative approaches.
 
-## Areas of Exploration
+**09. Prediction and Analysis**
 
-```mermaid
-flowchart TB
-    A[Artificial Intelligence] --> B[Machine Learning]
-    A --> C[Deep Learning]
-    B --> D[Supervised Learning]
-    B --> E[Unsupervised Learning]
-    B --> F[Natural Language Processing]
-    C --> G[Neural Networks]
-    C --> H[Computer Vision]
-    C --> I[Sequence Models]
-    D --> J[Classification & Regression]
-    E --> K[Clustering]
-    F --> L[Text & Sentiment Analysis]
-    G --> M[ANN & CNN]
-    H --> N[Image Recognition & OCR]
-    I --> O[LSTM & Forecasting]
-```
+Generate predictions and analyse the resulting model performance.
 
 ---
 
+# Machine Learning Landscape
+
+The following diagram illustrates the major areas explored throughout this repository.
+
+```mermaid
+flowchart TB
+    A["Artificial Intelligence"]
+
+    A --> B["Machine Learning"]
+    A --> C["Deep Learning"]
+
+    B --> D["Supervised Learning"]
+    B --> E["Unsupervised Learning"]
+    B --> F["Natural Language Processing"]
+
+    D --> G["Classification"]
+    D --> H["Regression"]
+    E --> I["Clustering"]
+
+    C --> J["Artificial Neural Networks"]
+    C --> K["Computer Vision"]
+    C --> L["Sequence Models"]
+
+    J --> M["ANN / CNN"]
+    K --> N["Image Recognition / OCR"]
+    L --> O["LSTM / Forecasting"]
+```
+
 # Model Evaluation
 
-Understanding model performance is just as important as training the model.
+Model evaluation provides a way to understand how well an algorithm performs on unseen data.
 
-Different projects explore different metrics depending on the problem.
+| Problem Type | Evaluation Techniques |
+|:---|:---|
+| Classification | Accuracy, Precision, Recall, F1-score |
+| Regression | MAE, MSE, RMSE, R² |
+| Clustering | Elbow Method, Silhouette Score |
+| Model Analysis | Confusion Matrix, ROC Curve, AUC |
+| Statistical Analysis | Correlation, Chi-Square, T-Test |
 
-| Task                 | Evaluation Methods                      |
-| -------------------- | --------------------------------------- |
-| Classification       | Accuracy, Precision, Recall, F1-score   |
-| Regression           | MAE, MSE, RMSE, R²                      |
-| Clustering           | Elbow Method, Silhouette Score          |
-| Model Analysis       | Confusion Matrix, ROC Curve, AUC        |
-| Statistical Analysis | Pearson Correlation, Chi-Square, T-Test |
+## Data Visualization
 
-## Visualizing Model Performance
+Visual analysis is used to understand datasets and evaluate model behaviour.
 
-Some of the visual analysis techniques explored across the projects include:
+Some of the techniques explored include:
 
 - Correlation heatmaps
-- Feature importance plots
+- Distribution plots
 - Confusion matrices
-- Actual vs predicted plots
+- Feature importance visualizations
+- Actual vs predicted comparisons
 - ROC curves
 - Learning curves
-- Accuracy and loss plots
-- Distribution and pair plots
+- Training accuracy and loss plots
 - Cluster visualizations
 
 ---
 
 # Getting Started
 
-You can explore and run the projects locally using Python and Jupyter Notebook.
+The projects can be explored locally using Python and Jupyter Notebook.
 
-### Prerequisites
+## Prerequisites
 
 - Python 3.x
 - pip
 - Jupyter Notebook
 
-### 1. Clone the Repository
+## Installation
+
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/dk0204-tech/Beginner_ML.git
 ```
 
-### 2. Navigate to the Repository
+**2. Navigate to the directory**
 
 ```bash
 cd Beginner_ML
 ```
 
-### 3. Create a Virtual Environment
+**3. Create a virtual environment**
 
 ```bash
 python -m venv .venv
 ```
 
-Activate it:
+**4. Activate the environment**
 
-**Windows**
+Windows:
 
 ```bash
 .venv\Scripts\activate
 ```
 
-**Linux / macOS**
+Linux / macOS:
 
 ```bash
 source .venv/bin/activate
 ```
 
-### 4. Install Dependencies
+**5. Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Some individual projects may require additional libraries depending on the notebook.
+Individual projects may require additional dependencies.
 
-### 5. Launch Jupyter Notebook
+**6. Launch Jupyter Notebook**
 
 ```bash
 jupyter notebook
 ```
 
-Navigate to any project folder, open its notebook, and run the cells.
+Navigate to the relevant project directory and open the notebook.
 
 ---
 
@@ -336,7 +365,6 @@ Beginner_ML/
 ├── 23_Deep_Learning_OCR_Handwritten_Digits/
 ├── 24_Deep_OCR_System/
 │
-├── datasets/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -344,37 +372,62 @@ Beginner_ML/
 
 ---
 
-# What's Next?
+# GitHub Analytics
 
-This repository is continuously evolving.
+<div align="center">
 
-Future additions and improvements will focus on:
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dk0204-tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-- Exploring more machine learning algorithms.
-- Experimenting with different neural network architectures.
-- Improving existing implementations.
-- Exploring more real-world datasets.
-- Experimenting with optimization and model evaluation.
-- Building increasingly complex AI applications.
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dk0204-tech&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=dk0204-tech&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dk0204-tech&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph"/>
+
+</div>
 
 ---
 
-## Acknowledgements
+# Future Exploration
 
-Thanks to the open-source community, documentation, datasets, and educational resources that make learning and experimenting with Machine Learning possible.
+This repository is continuously evolving.
 
-## Author
+Future work will involve exploring more algorithms, improving existing implementations, experimenting with advanced architectures, and building increasingly complex applications.
 
-<p align="center">
-  <b>Puneeth Ram</b>
-  <br/>
-  Computer Science Undergraduate
-  <br/><br/>
-  <a href="https://github.com/dk0204-tech">
-    <img src="https://img.shields.io/badge/GitHub-dk0204--tech-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
-  </a>
-</p>
+Areas of continued exploration include:
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=120&section=footer" width="100%" alt="Footer"/>
-</p>
+- Advanced machine learning algorithms
+- Deep learning architectures
+- Computer vision applications
+- Natural language processing
+- Time-series modelling
+- Model optimization
+- Practical AI applications
+
+---
+
+# Author
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PUNEETH%20RAM-COMPUTER%20SCIENCE%20UNDERGRADUATE-1C2541?style=for-the-badge&labelColor=0B132B"/>
+
+<br/><br/>
+
+<a href="https://github.com/dk0204-tech">
+<img src="https://img.shields.io/badge/GitHub-dk0204--tech-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+**Learning through implementation. Building through experimentation.**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0B132B,50:1C2541,100:3A506B" width="100%"/>
+
+</div>
